@@ -3,12 +3,10 @@
 ## Purpose
 
 This document describes the pseudo-code for:
-- Retrieving orders from the Shopify Order API
 - Parsing the Shopify order response
 - Persisting the data into an OMS designed using the UDM / OFBiz Order model
 
 
-## 1. Retrieve Orders from Shopify API
 
 ```pseudo
 
